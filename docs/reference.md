@@ -6,18 +6,18 @@ The options of `fusion.configure({ python: {...} })`, `fusion.configure({ rust: 
 
 | Option | Runtime | Default | |
 |---|---|---|---|
-| `workers` | both | `1` | Processes in the pool. They start on demand. |
-| `concurrency` | both | `1` | Calls a worker runs at the same time. |
-| `timeout` | both | `30000` | Milliseconds per call (in a stream, without progress). `0` disables it. |
-| `maxQueue` | both | `1000` | Calls waiting for a worker before `QUEUE_FULL`. |
-| `startTimeout` | both | `30000` | Milliseconds a worker has to become ready (raise it for big models). |
-| `cancelGrace` | both | `2000` | Milliseconds a worker has to cancel a call before it is killed. |
-| `maxCalls` | both | never | Replace a worker after this many calls. |
-| `maxMemory` | both | no limit | Replace a worker that uses more: bytes, `'512mb'`, `'1.5gb'`. |
-| `healthInterval` | both | `10000` | Ping idle workers every N ms. `0` disables it. |
-| `healthTimeout` | both | `10000` | Milliseconds a worker has to answer a ping. |
-| `forwardStderr` | both | `true` | Show what the workers write to their error output. |
-| `env` | both | `process.env` | The environment of the workers. |
+| `workers` | all | `1` | Processes in the pool. They start on demand. |
+| `concurrency` | all | `1` | Calls a worker runs at the same time. |
+| `timeout` | all | `30000` | Milliseconds per call (in a stream, without progress). `0` disables it. |
+| `maxQueue` | all | `1000` | Calls waiting for a worker before `QUEUE_FULL`. |
+| `startTimeout` | all | `30000` | Milliseconds a worker has to become ready (raise it for big models). |
+| `cancelGrace` | all | `2000` | Milliseconds a worker has to cancel a call before it is killed. |
+| `maxCalls` | all | never | Replace a worker after this many calls. |
+| `maxMemory` | all | no limit | Replace a worker that uses more: bytes, `'512mb'`, `'1.5gb'`. |
+| `healthInterval` | all | `10000` | Ping idle workers every N ms. `0` disables it. |
+| `healthTimeout` | all | `10000` | Milliseconds a worker has to answer a ping. |
+| `forwardStderr` | all | `true` | Show what the workers write to their error output. |
+| `env` | all | `process.env` | The environment of the workers. |
 | `path` | Python | `./python` | The directory with your components. |
 | `python` | Python | | The interpreter command (wins over `venv`). |
 | `venv` | Python | | A virtual environment whose interpreter is used. |

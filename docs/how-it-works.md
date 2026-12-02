@@ -50,4 +50,4 @@ A function declares what it takes and returns with `@action(...)` in Python or `
 
 ## Adding a runtime
 
-A runtime is an adapter plus a worker that speaks the protocol. See [Go](go.md) for the one that is planned, and [CONTRIBUTING.md](../CONTRIBUTING.md#adding-a-runtime) for what an adapter must provide.
+A runtime is an adapter plus a worker that speaks the protocol. See [Go](go.md) for one of them, and [CONTRIBUTING.md](../CONTRIBUTING.md#adding-a-runtime) for what an adapter must provide.

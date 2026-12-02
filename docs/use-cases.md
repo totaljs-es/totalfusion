@@ -83,7 +83,7 @@ ROUTE('GET /generate/', $ => fusion.sse($, fusion.python.stream('llm.generate', 
 
 ## Several runtimes in the same application
 
-**Run:** both runtimes can be configured in the same `fusion` and called side by side, each with its own pool (`fusion.python(...)`, `fusion.rust(...)` and `fusion.go(...)`). A pipeline that chains them (for example a model in Python and a post-processing step in Rust) was **not** built as an example.
+**Run:** the runtimes can be configured in the same `fusion` and called side by side, each with its own pool (`fusion.python(...)`, `fusion.rust(...)` and `fusion.go(...)`). A pipeline that chains them (for example a model in Python and a post-processing step in Rust) was **not** built as an example.
 
 ## Where it does not fit
 
